@@ -20,3 +20,8 @@ func ReadInput() string {
 	}
 	return strings.TrimRight(string(data), "\n")
 }
+
+func SplitLines(input string) []string {
+	arr := strings.Split(input, "\n")
+	return arr
+}
