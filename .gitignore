@@ -29,6 +29,9 @@ go.work.sum
 # env file
 .env
 
+# Puzzle inputs (AoC asks that these not be shared publicly)
+input.txt
+
 # Editor/IDE
 # .idea/
 # .vscode/
